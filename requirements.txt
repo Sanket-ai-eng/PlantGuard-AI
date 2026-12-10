@@ -1,0 +1,11 @@
+tensorflow==2.20.0
+numpy>=1.26,<3
+pandas>=2.2
+scikit-learn>=1.5
+joblib>=1.4
+Pillow>=10
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+requests>=2.32
+python-dotenv>=1.0

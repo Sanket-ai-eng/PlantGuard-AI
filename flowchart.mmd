@@ -1,0 +1,18 @@
+flowchart TD
+A[Leaf Image + Temperature + Humidity + Soil Moisture + Duration + Antioxidant Level] --> B[Data Preprocessing]
+B --> C[EfficientNetB0 Image Feature Extractor]
+B --> D[MLP Environmental Feature Extractor]
+C --> E[Feature Fusion]
+D --> E
+E --> F[Multi-Task Deep Neural Network]
+F --> G[Early Stress Flag]
+F --> H[Severity: Mild/Moderate/Severe]
+F --> I[Impact: Beneficial/Neutral/Harmful]
+F --> J[Quality Score]
+F --> K[Optimal Stress Duration]
+G --> L[Unified Result Dashboard]
+H --> L
+I --> L
+J --> L
+K --> L
+M[Open-Meteo Weather API] --> D
